@@ -1,4 +1,4 @@
-|AI problem | Tool solution | Process solution | People solution | AI solution |
+| [[Problems]] | [[Tools]] | [[Processes]] | [[People]] | [[AI]] |
 |--|--|--|--|--|
 |Hallucinated or factually incorrect code | Static analysis (linters, type checkers); AI‑assisted code reviews | Mandatory code reviews before merge | Train reviewers to spot AI‑generated anti‑patterns; Pair programming for real‑time validation | Chain‑of‑thought prompting or RAG to ground answers in docs|
 |Security vulnerabilities (e.g., injection) | SAST scanners, dependency scanners; AI‑powered security review bots | Security gate in CI/CD | Security champions embedded in teams | Fine‑tune model on secure‑coding patterns|
