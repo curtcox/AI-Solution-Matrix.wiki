@@ -1,0 +1,17 @@
+|AI problem | Tool solution | Process solution | People solution | AI solution |
+|--|--|--|--|--|
+|Hallucinated or factually incorrect code | Static analysis (linters, type checkers); AI‑assisted code reviews | Mandatory code reviews before merge | Train reviewers to spot AI‑generated anti‑patterns; Pair programming for real‑time validation | Chain‑of‑thought prompting or RAG to ground answers in docs|
+|Security vulnerabilities (e.g., injection) | SAST scanners, dependency scanners; AI‑powered security review bots | Security gate in CI/CD | Security champions embedded in teams | Fine‑tune model on secure‑coding patterns|
+|Licensing conflicts in generated code | License scanners (FOSSA, ScanCode) | OSS policy checklist in PR template | Educate devs on license basics | Prompt model to include SPDX identifiers; filter outputs|
+|Biased or non‑inclusive outputs | Bias detection tooling (Fairlearn) | Regular fairness audits | Diverse code‑review panels | Reinforcement learning from human feedback|
+|Outdated dependencies / APIs | Dependency update bots (Dependabot) | Weekly dependency review meeting | Assign maintainers for critical libs | Retrieval‑augmented generation with up‑to‑date API docs|
+|Inefficient or performance‑poor code | Performance profilers integrated in CI | Performance regression budget in definition of done | Train devs on micro‑benchmarking | Prompt model with performance constraints; use feedback loop with measurement|
+|Code style inconsistencies | Auto‑formatters (Prettier, Black) | Enforce style check in CI | Encourage formatter on save; Pair programming to reinforce style | Provide model with style guide examples or style‑tuned models|
+|Missing or inadequate test coverage | Coverage tools (JaCoCo, Istanbul) | Test‑coverage gates (e.g., ≥80%); Retrospectives to review escaped defects | Allocate time for test reviews | Few‑shot prompt with examples of tests so model generates tests|
+|Private or sensitive data leakage | Secret‑scanning tools (GitGuardian) | Pre‑commit hooks and CI secret scan | Security awareness training | Add PII filters; policy‑trained model|
+|IP or proprietary code leakage | Code similarity detectors (Moss) | Internal code review for external contributions | NDA training; escalate suspicious matches | Restrict training data to internal repos; implement citation requirement|
+|Architectural misalignment | Architecture compliance checkers (ArchUnit) | Architecture decision record (ADR) reviews | Architecture guild oversight | Use system design prompting with architecture context|
+| Non‑deterministic generated code | Snapshot tests for generated artifacts | Freeze AI generation for release branches; Retrospectives to analyse causes | Teach devs to baseline generation seeds | Use deterministic temperature/seeding; cache generated snippets|
+| Accessibility compliance issues | Accessibility linters (axe‑core) | Accessibility review checklist in PRs | Train devs on WCAG | Prompt model with accessibility guidelines|
+| Duplicate or bloated dependencies | Dependency dedup tools (npm dedupe) | Regular dependency hygiene sprints | Assign package owner role | Model retrieval limited to approved dependencies|
+| Developer knowledge loss (skill atrophy) | Knowledge‑base portals; AI‑generated contextual documentation | Scheduled retrospectives on learning; rotation of responsibilities | Pair programming, mentoring, brown‑bag sessions | AI chatbots that explain code; AI‑assisted code reviews with explanations|
